@@ -1,0 +1,87 @@
+{
+  "id": "old-hundredth",
+  "name": "Old Hundredth",
+  "kind": "metrical",
+  "composer": "Louis Bourgeois",
+  "year": 1551,
+  "source": "Genevan Psalter (1551), common isometric English form",
+  "variantNote": "Common isometric English form in 4/4: equal quarter notes beginning on a 1-beat anacrusis, with half-note final cadence.",
+  "rights": "Public domain",
+  "verified": false,
+  "sourceHint": "https://hymnary.org/tune/old_hundredth_bourgeois",
+  "metre": [8, 8, 8, 8],
+  "foot": "iambic",
+  "defaultKey": "G",
+  "timeSignature": "4/4",
+  "unitNoteLength": "1/4",
+  "tempo": 92,
+  "anacrusis": 1,
+  "lines": [
+    {
+      "fermata": false,
+      "ritard": false,
+      "events": [
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "bar", "style": "|" },
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "F#4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "E4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "D4", "duration": 1 }] },
+        { "type": "bar", "style": "|" },
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "notes": [{ "pitch": "A4", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "notes": [{ "pitch": "B4", "duration": 1 }] }
+      ]
+    },
+    {
+      "fermata": false,
+      "ritard": false,
+      "events": [
+        { "type": "slot", "notes": [{ "pitch": "B4", "duration": 1 }] },
+        { "type": "bar", "style": "|" },
+        { "type": "slot", "notes": [{ "pitch": "B4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "B4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "A4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "bar", "style": "|" },
+        { "type": "slot", "notes": [{ "pitch": "C5", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "notes": [{ "pitch": "B4", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "notes": [{ "pitch": "A4", "duration": 1 }] }
+      ]
+    },
+    {
+      "fermata": false,
+      "ritard": false,
+      "events": [
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "bar", "style": "|" },
+        { "type": "slot", "notes": [{ "pitch": "A4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "B4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "A4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "bar", "style": "|" },
+        { "type": "slot", "notes": [{ "pitch": "E4", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "notes": [{ "pitch": "F#4", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "notes": [{ "pitch": "G4", "duration": 1 }] }
+      ]
+    },
+    {
+      "fermata": true,
+      "ritard": true,
+      "events": [
+        { "type": "slot", "notes": [{ "pitch": "D5", "duration": 1 }] },
+        { "type": "bar", "style": "|" },
+        { "type": "slot", "notes": [{ "pitch": "B4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "A4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "C5", "duration": 1 }] },
+        { "type": "bar", "style": "|" },
+        { "type": "slot", "notes": [{ "pitch": "B4", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "notes": [{ "pitch": "A4", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "splittable": true, "notes": [{ "pitch": "G4", "duration": 2, "fermata": true }] },
+        { "type": "rest", "duration": 1 },
+        { "type": "bar", "style": "|]" }
+      ]
+    }
+  ]
+}

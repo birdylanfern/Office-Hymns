@@ -1,0 +1,14 @@
+{
+  "name": "english-divine-office-hymns",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static English hymn browser with syllable-to-note alignment, ABC notation rendering, and WebAudio playback.",
+  "scripts": {
+    "dev": "node tools/serve.js",
+    "build": "node tools/build-index.js",
+    "test": "node tools/test-align.js",
+    "lint": "node --check app.js js/align.js js/abc-builder.js js/player.js tools/build-index.js tools/test-align.js tools/serve.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

@@ -1,0 +1,84 @@
+{
+  "id": "merton",
+  "name": "Merton",
+  "kind": "metrical",
+  "composer": "William Henry Monk",
+  "year": 1850,
+  "source": "The Parish Choir (1850)",
+  "rights": "Public domain",
+  "verified": false,
+  "sourceHint": "https://hymnary.org/tune/merton_monk",
+  "metre": [8, 7, 8, 7],
+  "foot": "trochaic",
+  "defaultKey": "Eb",
+  "timeSignature": "4/4",
+  "unitNoteLength": "1/4",
+  "tempo": 100,
+  "anacrusis": 1,
+  "lines": [
+    {
+      "fermata": false,
+      "ritard": false,
+      "events": [
+        { "type": "slot", "notes": [{ "pitch": "Eb4", "duration": 1 }] },
+        { "type": "bar", "style": "|" },
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "Bb4", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "notes": [{ "pitch": "Bb4", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "notes": [{ "pitch": "Ab4", "duration": 1 }] },
+        { "type": "bar", "style": "|" },
+        { "type": "slot", "notes": [{ "pitch": "C5", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "C5", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "Bb4", "duration": 1 }] }
+      ]
+    },
+    {
+      "fermata": false,
+      "ritard": false,
+      "events": [
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "bar", "style": "|" },
+        { "type": "slot", "notes": [{ "pitch": "Ab4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "Bb4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "Bb4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "Ab4", "duration": 1 }] },
+        { "type": "bar", "style": "|" },
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "slot", "splittable": true, "notes": [{ "pitch": "F4", "duration": 2 }] }
+      ]
+    },
+    {
+      "fermata": false,
+      "ritard": false,
+      "events": [
+        { "type": "slot", "notes": [{ "pitch": "Bb4", "duration": 1 }] },
+        { "type": "bar", "style": "|" },
+        { "type": "slot", "notes": [{ "pitch": "Bb4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "Eb5", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "notes": [{ "pitch": "D5", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "notes": [{ "pitch": "C5", "duration": 1 }] },
+        { "type": "bar", "style": "|" },
+        { "type": "slot", "notes": [{ "pitch": "Bb4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "Ab4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] }
+      ]
+    },
+    {
+      "fermata": true,
+      "ritard": true,
+      "events": [
+        { "type": "slot", "notes": [{ "pitch": "F4", "duration": 1 }] },
+        { "type": "bar", "style": "|" },
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "Ab4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "F4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "bar", "style": "|" },
+        { "type": "slot", "notes": [{ "pitch": "F4", "duration": 1 }] },
+        { "type": "slot", "splittable": true, "notes": [{ "pitch": "Eb4", "duration": 2, "fermata": true }] },
+        { "type": "rest", "duration": 1 },
+        { "type": "bar", "style": "|]" }
+      ]
+    }
+  ]
+}

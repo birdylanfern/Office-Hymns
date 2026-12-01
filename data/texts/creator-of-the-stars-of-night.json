@@ -1,0 +1,57 @@
+{
+  "id": "creator-of-the-stars-of-night",
+  "bookNumber": 2,
+  "title": "Creator of the Stars of Night",
+  "author": "John Mason Neale",
+  "year": 1852,
+  "translating": "Conditor alme siderum",
+  "latin": "Conditor alme siderum",
+  "metre": [8, 8, 8, 8],
+  "metreName": "LM (8.8.8.8)",
+  "foot": "iambic",
+  "seasons": ["Advent"],
+  "hours": ["Vespers"],
+  "rights": "Public domain (John Mason Neale, 1852)",
+  "source": "1974 Divine Office (non-ICEL) index, no. 2; text from Neale (1852)",
+  "bookVersion": "unverified",
+  "bookVersionNote": "Text is Neale's original; the 1974 book may differ.",
+  "defaultTune": "conditor-alme-siderum",
+  "stanzas": [
+    [
+      "Cre-a-tor of the stars of night,",
+      "Thy peo-ple’s ev-er-last-ing light,",
+      "Je-su, Re-deem-er, save us all,",
+      "And hear Thy ser-vants when they call."
+    ],
+    [
+      "Thou, griev-ing that the an-cient curse",
+      "Should doom to death a u-ni-verse,",
+      "Hast found the med-icine, full of grace,",
+      "To save and heal a ru-ined race."
+    ],
+    [
+      "Thou cam’st, the Bride-groom of the bride,",
+      "As drew the world to eve-ning-tide;",
+      "Pro-ceed-ing from a vir-gin shrine,",
+      "The spot-less Vic-tim all di-vine."
+    ],
+    [
+      "At Whose dread Name, ma-jes-tic now,",
+      "All knees must bend, all hearts must bow;",
+      "And things ce-les-trial Thee shall own,",
+      "And things ter-res-trial, Lord a-lone."
+    ],
+    [
+      "O Thou Whose com-ing is with dread",
+      "To judge and doom the quick and dead,",
+      "Pre-serve us, while we dwell be-low,",
+      "From ev-ery in-sult of the foe."
+    ],
+    [
+      "To God the Fa-ther, God the Son,",
+      "And God the Spir-it, Three in One,",
+      "Laud, hon-or, might, and glo-ry be",
+      "From age to age e-ter-nal-ly."
+    ]
+  ]
+}

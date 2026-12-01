@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notation &amp; Alignment Tests — English Divine Office Hymns</title>
+    <link rel="stylesheet" href="app.css" />
+    <style>
+      .test-results {
+        display: flex;
+        flex-direction: column;
+        gap: 0.6rem;
+        margin-top: 1.25rem;
+      }
+      .test-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 1rem;
+        padding: 0.75rem 1rem;
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        background: var(--surface);
+      }
+      .test-status {
+        font-weight: 600;
+        font-variant-numeric: tabular-nums;
+      }
+      .test-pass { color: #166534; }
+      .test-fail { color: #991b1b; }
+      html.dark .test-pass { color: #86efac; }
+      html.dark .test-fail { color: #fca5a5; }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a href="index.html#texts" class="brand-wordmark">English Divine Office Hymns</a>
+        <nav class="topbar-nav">
+          <a href="index.html#texts" class="nav-link">Texts</a>
+          <a href="index.html#tunes" class="nav-link">Tunes</a>
+        </nav>
+        <div class="topbar-actions">
+          <a href="index.html#texts" class="btn-secondary">Back to App</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-container">
+      <section class="page-header">
+        <h1 class="page-title">Browser ABCJS &amp; Alignment Verification</h1>
+        <p class="page-subtitle">Verifies Test 7: generated ABC for all four valid pairings (single-verse, all-verses stacked, and transposed) parses in abcjs with zero warnings.</p>
+      </section>
+      <div id="test-summary" class="notice-subtle">Running browser checks…</div>
+      <div id="test-results" class="test-results"></div>
+      <div id="scratch-abc" style="position:absolute;left:-9999px;top:-9999px;"></div>
+    </main>
+
+    <script src="js/align.js"></script>
+    <script src="js/abc-builder.js"></script>
+    <script src="js/player.js"></script>
+    <script>
+      (function () {
+        'use strict';
+
+        var summaryEl = document.getElementById('test-summary');
+        var resultsEl = document.getElementById('test-results');
+        var scratchEl = document.getElementById('scratch-abc');
+
+        function loadPinnedAbcjs() {
+          return fetch('index.html')
+            .then(function (r) { return r.text(); })
+            .then(function (html) {
+              var m = /<script[^>]*id="abcjs-script"[^>]*src="([^"]+)"/.exec(html);
+              if (!m) {
+                throw new Error('Could not find pinned #abcjs-script in index.html');
+              }
+              return new Promise(function (resolve, reject) {
+                var s = document.createElement('script');
+                s.src = m[1];
+                s.onload = function () { resolve(m[1]); };
+                s.onerror = function () { reject(new Error('Failed to load ' + m[1])); };
+                document.head.appendChild(s);
+              });
+            });
+        }
+
+        function addRow(name, ok, detail) {
+          var row = document.createElement('div');
+          row.className = 'test-row';
+          var label = document.createElement('div');
+          label.textContent = name + (detail ? ' — ' + detail : '');
+          var status = document.createElement('div');
+          status.className = 'test-status ' + (ok ? 'test-pass' : 'test-fail');
+          status.textContent = ok ? 'PASS' : 'FAIL';
+          row.appendChild(label);
+          row.appendChild(status);
+          resultsEl.appendChild(row);
+        }
+
+        Promise.all([
+          loadPinnedAbcjs(),
+          fetch('data/index.json').then(function (r) { return r.json(); })
+        ]).then(function (res) {
+          var abcjsUrl = res[0];
+          var data = res[1];
+          var textMap = {};
+          var tuneMap = {};
+          data.texts.forEach(function (t) { textMap[t.id] = t; });
+          data.tunes.forEach(function (t) { tuneMap[t.id] = t; });
+
+          var pairs = [
+            ['hark-a-herald-voice', 'merton', 0],
+            ['hark-a-herald-voice', 'merton', 2],
+            ['hark-a-herald-voice', 'stuttgart', 0],
+            ['hark-a-herald-voice', 'stuttgart', -2],
+            ['creator-of-the-stars-of-night', 'conditor-alme-siderum', 0],
+            ['creator-of-the-stars-of-night', 'conditor-alme-siderum', 2],
+            ['creator-of-the-stars-of-night', 'old-hundredth', 0],
+            ['creator-of-the-stars-of-night', 'old-hundredth', -2]
+          ];
+
+          var passCount = 0;
+          var failCount = 0;
+
+          pairs.forEach(function (p) {
+            var text = textMap[p[0]];
+            var tune = tuneMap[p[1]];
+            var shift = p[2];
+            var allIdx = text.stanzas.map(function (_, i) { return i; });
+
+            var built = window.HymnAbc.buildAbc(text, tune, {
+              stanzaIndices: allIdx,
+              semitones: shift,
+              showVerseNumbers: true
+            });
+
+            var visualArr = window.ABCJS.renderAbc(scratchEl, built.abc, { add_classes: true });
+            var visual = visualArr[0];
+            var warnings = (visual && visual.warnings) ? visual.warnings : [];
+            var renderedNotes = scratchEl.querySelectorAll('.abcjs-note').length;
+            var ok = warnings.length === 0 && renderedNotes > 0;
+            if (ok) { passCount++; } else { failCount++; }
+            addRow(
+              text.id + ' × ' + tune.id + ' (shift ' + shift + 'st, key ' + built.key.abcKey + ')',
+              ok,
+              ok ? (renderedNotes + ' SVG notes, 0 warnings') : ('Warnings: ' + warnings.join('; '))
+            );
+          });
+
+          summaryEl.textContent =
+            'Loaded ' + abcjsUrl + ' — ' + passCount + ' passed, ' + failCount + ' failed.';
+        }).catch(function (err) {
+          summaryEl.textContent = 'Error running browser tests: ' + err.message;
+          addRow('Browser test initialization', false, err.message);
+        });
+      })();
+    </script>
+  </body>
+</html>

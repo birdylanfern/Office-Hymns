@@ -1,0 +1,6 @@
+{
+  "name": "English Divine Office Hymns",
+  "description": "Static hymn browser and melody-to-text aligner for English hymns of the 1974 Divine Office, featuring ABC notation rendering, diatonic transposition, and WebAudio synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

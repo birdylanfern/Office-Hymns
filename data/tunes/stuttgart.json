@@ -1,0 +1,82 @@
+{
+  "id": "stuttgart",
+  "name": "Stuttgart",
+  "kind": "metrical",
+  "composer": "Attributed to Christian Friedrich Witt",
+  "year": 1715,
+  "source": "Psalmodia Sacra (Gotha, 1715)",
+  "rights": "Public domain",
+  "verified": false,
+  "sourceHint": "https://hymnary.org/tune/stuttgart_psalmodia_sacra",
+  "metre": [8, 7, 8, 7],
+  "foot": "trochaic",
+  "defaultKey": "G",
+  "timeSignature": "4/4",
+  "unitNoteLength": "1/4",
+  "tempo": 104,
+  "anacrusis": 0,
+  "lines": [
+    {
+      "fermata": false,
+      "ritard": false,
+      "events": [
+        { "type": "slot", "notes": [{ "pitch": "D4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "D4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "bar", "style": "|" },
+        { "type": "slot", "notes": [{ "pitch": "A4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "A4", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "notes": [{ "pitch": "B4", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "bar", "style": "|" }
+      ]
+    },
+    {
+      "fermata": false,
+      "ritard": false,
+      "events": [
+        { "type": "slot", "notes": [{ "pitch": "D5", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "D5", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "E5", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "C5", "duration": 1 }] },
+        { "type": "bar", "style": "|" },
+        { "type": "slot", "notes": [{ "pitch": "A4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "D5", "duration": 1 }] },
+        { "type": "slot", "splittable": true, "notes": [{ "pitch": "B4", "duration": 2 }] },
+        { "type": "bar", "style": "|" }
+      ]
+    },
+    {
+      "fermata": false,
+      "ritard": false,
+      "events": [
+        { "type": "slot", "notes": [{ "pitch": "B4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "B4", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "notes": [{ "pitch": "A4", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "notes": [{ "pitch": "D5", "duration": 1 }] },
+        { "type": "bar", "style": "|" },
+        { "type": "slot", "notes": [{ "pitch": "B4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "A4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "F#4", "duration": 1 }] },
+        { "type": "bar", "style": "|" }
+      ]
+    },
+    {
+      "fermata": true,
+      "ritard": true,
+      "events": [
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "A4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "B4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "C5", "duration": 1 }] },
+        { "type": "bar", "style": "|" },
+        { "type": "slot", "notes": [{ "pitch": "A4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "F#4", "duration": 1 }] },
+        { "type": "slot", "splittable": true, "notes": [{ "pitch": "G4", "duration": 2, "fermata": true }] },
+        { "type": "bar", "style": "|]" }
+      ]
+    }
+  ]
+}

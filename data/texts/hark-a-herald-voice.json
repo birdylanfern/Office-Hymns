@@ -1,0 +1,51 @@
+{
+  "id": "hark-a-herald-voice",
+  "bookNumber": 1,
+  "title": "Hear the Herald Voice Resounding",
+  "author": "Edward Caswall",
+  "year": 1849,
+  "translating": "Vox clara ecce intonat",
+  "latin": "Vox clara ecce intonat",
+  "metre": [8, 7, 8, 7],
+  "metreName": "8.7.8.7",
+  "foot": "trochaic",
+  "seasons": ["Advent"],
+  "hours": ["Lauds"],
+  "rights": "Public domain (Edward Caswall, 1849)",
+  "source": "1974 Divine Office (non-ICEL) index, no. 1; text from Caswall (1849)",
+  "bookVersion": "unverified",
+  "bookVersionNote": "Text is Caswall's original; the 1974 book may differ.",
+  "defaultTune": "merton",
+  "stanzas": [
+    [
+      "Hark! a her-ald voice is call-ing:",
+      "‘Christ is nigh,’ it seems to say;",
+      "‘Cast a-way the dreams of dark-ness,",
+      "O ye chil-dren of the day!’"
+    ],
+    [
+      "Start-led at the sol-emn warn-ing,",
+      "Let the earth-bound soul a-rise;",
+      "Christ, her Sun, all sloth dis-pel-ling,",
+      "Shines u-pon the morn-ing skies."
+    ],
+    [
+      "Lo! the Lamb, so long ex-pect-ed,",
+      "Comes with par-don down from heaven;",
+      "Let us haste, with tears of sor-row,",
+      "One and all to be for-given;"
+    ],
+    [
+      "So when next he comes with glo-ry,",
+      "Wrap-ping all the earth in fear,",
+      "May he then as our de-fend-er",
+      "Of the clouds of heaven ap-pear."
+    ],
+    [
+      "Hon-our, glo-ry, vir-tue, mer-it,",
+      "To the Fa-ther and the Son,",
+      "With the co-e-ter-nal Spir-it,",
+      "While un-end-ing a-ges run."
+    ]
+  ]
+}

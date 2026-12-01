@@ -1,0 +1,76 @@
+{
+  "id": "conditor-alme-siderum",
+  "name": "Conditor alme siderum",
+  "kind": "chant",
+  "composer": "Sarum plainchant, Mode IV",
+  "year": null,
+  "source": "Sarum Hymnal (Mode IV plainsong)",
+  "rights": "Public domain",
+  "verified": false,
+  "sourceHint": "https://hymnary.org/tune/conditor_alme_siderum",
+  "metre": [8, 8, 8, 8],
+  "foot": "free",
+  "defaultKey": "Ephr",
+  "timeSignature": "none",
+  "unitNoteLength": "1/8",
+  "tempo": 126,
+  "anacrusis": 0,
+  "lines": [
+    {
+      "fermata": false,
+      "ritard": true,
+      "events": [
+        { "type": "slot", "notes": [{ "pitch": "E4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "A4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "slot", "splittable": true, "notes": [{ "pitch": "A4", "duration": 1 }, { "pitch": "B4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "A4", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "notes": [{ "pitch": "A4", "duration": 1 }] }
+      ]
+    },
+    {
+      "fermata": false,
+      "ritard": true,
+      "events": [
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "A4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "B4", "duration": 1 }] },
+        { "type": "slot", "splittable": true, "notes": [{ "pitch": "C5", "duration": 1 }, { "pitch": "B4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "A4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "notes": [{ "pitch": "F4", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "notes": [{ "pitch": "E4", "duration": 1 }] }
+      ]
+    },
+    {
+      "fermata": false,
+      "ritard": true,
+      "events": [
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "A4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "slot", "splittable": true, "notes": [{ "pitch": "F4", "duration": 1 }, { "pitch": "E4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "D4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "E4", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "notes": [{ "pitch": "A4", "duration": 1 }] }
+      ]
+    },
+    {
+      "fermata": false,
+      "ritard": true,
+      "events": [
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "F4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "E4", "duration": 1 }] },
+        { "type": "slot", "splittable": true, "notes": [{ "pitch": "F4", "duration": 1 }, { "pitch": "G4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "A4", "duration": 1 }] },
+        { "type": "slot", "notes": [{ "pitch": "G4", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "notes": [{ "pitch": "F4", "duration": 1 }, { "pitch": "G4", "duration": 1 }, { "pitch": "F4", "duration": 1 }] },
+        { "type": "slot", "mergeable": true, "notes": [{ "pitch": "E4", "duration": 1 }] }
+      ]
+    }
+  ]
+}
